@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Hash Routing Site via hiding and showing sections</title>
+        
+        <link rel="stylesheet" href="style.css" />
+        
+    </head>
+    <body>
+    <nav>
+        <a href="#/">Головна</a>
+        <a href="#/about">Про нас</a>
+        <a href="#/services">Послуги</a>
+        <a href="#/blog">Блог</a>
+        <a href="#/contact">Контакти</a>
+    </nav>
+
+    <main>
+        <section id="home">
+        <h1>Головна</h1>
+        <p>Ласкаво просимо на наш сайт!</p>
+        </section>
+
+        <section id="about" hidden>
+        <h1>Про нас</h1>
+        <p>Тут інформація про компанію.</p>
+        </section>
+
+        <section id="services" hidden>
+        <h1>Послуги</h1>
+        <p>Опис послуг які надає компанія.</p>
+        </section>
+
+        <section id="blog" hidden>
+        <h1>Блог</h1>
+        <p>Тут можна розміщувати корисні статті.</p>
+        </section>
+
+        <section id="contact" hidden>
+        <h1>Контакти</h1>
+        <p>Як з нами зв’язатися.</p>
+        </section>
+    </main>
+
+    <script src="router.js"></script>
+    </body>
+</html>
